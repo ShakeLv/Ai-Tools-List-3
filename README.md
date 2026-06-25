@@ -23,6 +23,7 @@ This repository contains a curated list of AI tools, YouTube content ideas, and 
 | ElevenLabs | Voiceover generation |
 | Pictory.ai | Video creation |
 | Notion AI | Note + AI work |
+| Remio | Local-first AI memory and personal knowledge base |
 | Canva AI | Design with AI |
 
 ---
